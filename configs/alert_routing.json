@@ -1,0 +1,6 @@
+{
+  "low": ["local_log"],
+  "medium": ["local_log", "nurse_station"],
+  "high": ["local_log", "nurse_station", "pager"],
+  "critical": ["local_log", "nurse_station", "pager", "charge_nurse_escalation"]
+}

@@ -1,0 +1,2 @@
+# VitalSentinel development/test dependencies (runtime library is stdlib-only).
+pytest>=7.4,<10

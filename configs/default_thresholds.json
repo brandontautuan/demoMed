@@ -1,0 +1,7 @@
+{
+  "profile": "adult_default",
+  "heart_rate": { "min": 40.0, "max": 120.0, "unit": "bpm" },
+  "spo2": { "min": 90.0, "unit": "%" },
+  "systolic_bp": { "min": 90.0, "max": 180.0, "unit": "mmHg" },
+  "respiratory_rate": { "min": 8.0, "max": 30.0, "unit": "br/min" }
+}

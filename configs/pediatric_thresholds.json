@@ -1,0 +1,7 @@
+{
+  "profile": "pediatric_general",
+  "heart_rate": { "min": 60.0, "max": 160.0, "unit": "bpm" },
+  "spo2": { "min": 92.0, "unit": "%" },
+  "systolic_bp": { "min": 75.0, "max": 150.0, "unit": "mmHg" },
+  "respiratory_rate": { "min": 14.0, "max": 40.0, "unit": "br/min" }
+}
